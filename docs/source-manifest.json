@@ -1,0 +1,61 @@
+{
+  "source_project": "ContextLoft native-memory research workspace",
+  "extracted_on": "2026-12-12",
+  "files": [
+    {
+      "source": "storage_bridge/types.py",
+      "destination": "src/contextloft/types.py",
+      "source_sha256": "fe8e3be9c20b7ee2c0aff3c842902937ca51320dff5911e95a495691b83e69bf"
+    },
+    {
+      "source": "storage_bridge/store.py",
+      "destination": "src/contextloft/store.py",
+      "source_sha256": "2838de9516ba9e28167dafe86dfe330cc4b933412ba36d82dcdac74cc68ccc20"
+    },
+    {
+      "source": "storage_bridge/engine.py",
+      "destination": "src/contextloft/engine.py",
+      "source_sha256": "aeae8727b43051bb764a67ca032519a12e07c5806e8738c70b6a73653772a278"
+    },
+    {
+      "source": "storage_bridge/streaming.py",
+      "destination": "src/contextloft/streaming.py",
+      "source_sha256": "19e64b16c078acd6370f09b23130ff97e76a34a77bb9fdd728c4530103ec65fa"
+    },
+    {
+      "source": "storage_bridge/mlx_backend.py",
+      "destination": "src/contextloft/mlx_backend.py",
+      "source_sha256": "7b3a8a1a20bc7fcdc8b1722f61c7a8704df17806179d2927e39b74d75ebff236"
+    },
+    {
+      "source": "tests/test_store.py",
+      "destination": "tests/test_store.py",
+      "source_sha256": "c05590d75bff560ee6d1f117c44095a0c1b7314966a2257973324514321b6089"
+    },
+    {
+      "source": "tests/test_engine.py",
+      "destination": "tests/test_engine.py",
+      "source_sha256": "e822154def31fefa7451bb1eb45194cc2b590150b8dd4f0c61d128ec14037889"
+    },
+    {
+      "source": "tests/test_engine_streaming.py",
+      "destination": "tests/test_engine_streaming.py",
+      "source_sha256": "52db754868a4a294ba66a29a8f2dfe66aae069916f523b72ab7e8683a419a4b9"
+    },
+    {
+      "source": "tests/test_streaming.py",
+      "destination": "tests/test_streaming.py",
+      "source_sha256": "45d43d9152a76329719e9c206177b88f95e833c69a2121402cd5e3f3b62db3f0"
+    },
+    {
+      "source": "tests/test_mlx_backend.py",
+      "destination": "tests/test_mlx_backend.py",
+      "source_sha256": "86de293260615608dce592a542671cc90cdee4635ae1e9018fbb00e99ec3b003"
+    },
+    {
+      "source": "tests/test_mlx_streaming.py",
+      "destination": "tests/test_mlx_streaming.py",
+      "source_sha256": "61c6c3c28659f6a592511580481f0b4d4848be0a902b2b3c9f6c55d96276fb2c"
+    }
+  ]
+}

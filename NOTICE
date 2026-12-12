@@ -1,0 +1,12 @@
+ContextLoft 0.1.0
+Copyright (c) 2026 Rahul Jangir S
+
+This standalone package extracts the storage_bridge component and its focused
+tests from the author's ContextLoft native-memory research workspace. The
+original checkpoint schema identifiers are retained for provenance. See
+docs/PROVENANCE.md and docs/source-manifest.json for the extraction boundary.
+
+The optional MLX adapter calls MLX and MLX LM APIs. Those projects are separate
+dependencies, not vendored code, and retain their own licenses. No model
+weights, tokenizer files, third-party datasets, or cloud deployment code are
+distributed here. Model licenses remain the responsibility of the user.

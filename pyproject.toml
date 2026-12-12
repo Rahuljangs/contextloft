@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "contextloft"
+version = "0.1.0"
+description = "Persistent exact-prefix and incremental-session state reuse for compatible inference backends"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Rahul Jangir S"}]
+keywords = ["inference", "prefix-cache", "kv-cache", "persistence", "mlx"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+mlx = [
+  "mlx==0.32.4; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "mlx-lm==0.32.2; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+dev = ["build>=1.2,<2", "twine>=6,<7"]
+
+[project.scripts]
+contextloft-demo = "contextloft.demo:main"
+
+[project.urls]
+Repository = "https://github.com/Rahuljangs/contextloft"
+Issues = "https://github.com/Rahuljangs/contextloft/issues"
+Changelog = "https://github.com/Rahuljangs/contextloft/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/contextloft"]
+core-metadata-version = "2.4"
+
+[tool.hatch.build.targets.sdist]
+core-metadata-version = "2.4"
+include = [
+  "/src", "/tests", "/docs", "/examples", "/.github/workflows",
+  "/README.md", "/CHANGELOG.md", "/CONTRIBUTING.md", "/SECURITY.md",
+  "/LICENSE", "/NOTICE", "/pyproject.toml", "/.gitignore",
+]
