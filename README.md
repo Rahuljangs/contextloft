@@ -1,6 +1,8 @@
 # ContextLoft
 
-**Keep exact inference state between requests—and across process restarts.**
+**Save a language model’s KV cache to disk and reuse it when the next prompt starts with the same tokens.**
+
+![ContextLoft saves the KV cache, checks the model, runtime and token prefix, then restores eight of nine input tokens in a synthetic CPU demo.](https://raw.githubusercontent.com/Rahuljangs/contextloft/main/docs/diagrams/overview.svg)
 
 ContextLoft is a small Python library for persisting exact token-prefix and
 incremental-session state from a compatible inference backend. It combines a
